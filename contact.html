@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | BetaLoopx Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">BetaLoopx Studio</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav id="nav-menu" class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <h1>Contact</h1>
+      <p>Direct email: utkarshkaushal6001@gmail.com | Phone: 8604666001</p>
+    </section>
+
+    <form id="contact-form" class="card form-grid" novalidate>
+      <label>
+        <span>Name</span>
+        <input type="text" name="name" required placeholder="Your name">
+      </label>
+      <label>
+        <span>Email</span>
+        <input type="email" name="email" required placeholder="you@example.com">
+      </label>
+      <label>
+        <span>Project Brief</span>
+        <textarea name="brief" rows="4" required placeholder="Video format, turnaround, reference links"></textarea>
+      </label>
+      <button class="btn primary" type="submit">Send Inquiry</button>
+      <p id="form-status" class="status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>BetaLoopx Studio — Utkarsh Kaushal</span>
+      <a href="https://utkarshkaushalnetlifyapp.netlify.app" target="_blank" rel="noopener noreferrer">Portfolio</a>
+    </div>
+  </footer>
+</body>
+</html>
